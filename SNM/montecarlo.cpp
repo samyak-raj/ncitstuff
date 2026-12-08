@@ -19,7 +19,7 @@ int main() {
     cout << "PI: " << pi<< endl;
     double actual =(double) 22/7;
     error = abs(((actual - pi)/actual) * 100);
-    cout << error << endl;
+    cout << "Error %: " << error << "%" << endl;
     
     return 0;
 }
