@@ -1,3 +1,4 @@
 {
-    "git.ignoreLimitWarning": true
+  "git.ignoreLimitWarning": true,
+  "c-cpp-compile-run.cpp-compiler": "C:\\MinGW\\bin\\g++.exe"
 }

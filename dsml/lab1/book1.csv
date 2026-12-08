@@ -1,0 +1,21 @@
+Student_ID,Name,Gender,Age,City,Attendance (%),Study_Hours (per week),Marks (out of 100),Monthly_Expense (NPR)
+101,Aarav Sharma,Male,21,Kathmandu,92,12,78,15000
+102,Sita Thapa,Female,22,Lalitpur,88,10,72,14000
+103,Bikash Gurung,Male,,Bhaktapur,75,8,65,12000
+104,Anisha Karki,F,20,kathmandu,95,14,85,16000
+105,Rohan Shrestha,Male,23,Pokhara,,6,58,13000
+106,Priya Adhikari,Female,21,Lalitpur,90,11,,15500
+107,Sujan Rai,male,220,Kathmandu,82,9,70,14500
+102,Sita Thapa,Female,22,Lalitpur,88,10,72,14000
+108,Nisha Maharjan,Female,22,,85,10,74,13500
+109,Kiran Tamang,Male,21,Bhaktapur,120,7,62,12500
+110,Asmita Basnet,Female,20,Kathmandu,93,45,98,17000
+104,Anisha Karki,F,20,kathmandu,95,14,85,16000
+111,Deepak Magar,,22,Pokhara,78,8,145,14000
+112,Sarina Joshi,Female,21,Lalitpur,91,12,80,150000
+113,Manish KC,M,24,Kathmandu,70,5,12,11000
+114,Rina Lama,Female,-21,Bhaktapur,87,11,76,
+115,Saurav Poudel,Male,22,Kathmandu,80,,68,13000
+116,Pooja Bhandari,Female,21,KTM,89,10,73,14200
+117,Anil Bhattarai,Male,23,Lalitpur,76,9,66,12800
+118,Kabita Dahal,female,20,Pokhara,94,13,82,15800
